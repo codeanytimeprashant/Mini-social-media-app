@@ -1,162 +1,98 @@
 # Mini Social Media App
 
-A full-stack social media application built using **Node.js**, **Express.js**, **MongoDB**, and **EJS**. The application allows users to register, authenticate securely using JWT, create posts, and manage their profile.
+A simple full-stack social media application built with **Node.js**, **Express.js**, **MongoDB**, and **EJS**. The project demonstrates user authentication, post management, profile customization, and basic social interactions while following backend development fundamentals.
 
 ## Features
 
-* User Registration
-* User Login Authentication
-* Password Hashing using bcrypt
-* JWT-Based Authentication
-* Protected Routes
-* Create Posts
-* User-Post Relationship using MongoDB References
-* Dynamic UI with EJS Templates
-* Cookie-Based Session Handling
-* Logout Functionality
+* Secure user registration and login
+* JWT-based authentication
+* Password hashing using bcrypt
+* Create and manage posts
+* Edit posts
+* Like and unlike posts
+* Upload profile pictures using Multer
+* User profile management
+* MongoDB document relationships using Mongoose
+* Protected routes using authentication middleware
 
 ## Tech Stack
 
-### Backend
+**Backend**
 
 * Node.js
 * Express.js
 
-### Database
+**Database**
 
 * MongoDB
 * Mongoose
 
-### Authentication & Security
+**Frontend**
+
+* EJS
+* HTML
+* CSS
+
+**Authentication & Security**
 
 * JWT (JSON Web Token)
 * bcrypt
 * cookie-parser
 
-### Frontend
+**File Upload**
 
-* EJS
+* Multer
 
 ## Project Structure
 
-```bash
-Mini_Project
+```text
+Mini-social-media-app
 │
+├── config
 ├── models
-│   ├── user.js
-│   └── post.js
-│
+├── public
 ├── views
-│   ├── index.ejs
-│   ├── login.ejs
-│   └── profile.ejs
-│
 ├── app.js
 ├── package.json
-├── package-lock.json
 └── .gitignore
 ```
 
-## Database Schema
+## How It Works
 
-### User Schema
+* Users register with their personal details.
+* Passwords are securely hashed before being stored.
+* After login, a JWT token is generated and stored in cookies.
+* Authenticated users can create, edit, like, and unlike posts.
+* Users can upload a profile picture.
+* User-post relationships are managed using MongoDB references and Mongoose's `populate()` method.
 
-```javascript
-{
-    username: String,
-    name: String,
-    age: Number,
-    email: String,
-    password: String,
-    posts: [ObjectId]
-}
-```
+## What I Learned
 
-### Post Schema
+This project helped me understand:
 
-```javascript
-{
-    user: ObjectId,
-    content: String,
-    date: Date,
-    likes: [ObjectId]
-}
-```
+* Authentication using JWT
+* Password encryption with bcrypt
+* Express routing and middleware
+* MongoDB relationships
+* Mongoose `populate()`
+* CRUD operations
+* File uploads with Multer
+* Cookie-based authentication
+* Server-side rendering with EJS
+* Git and GitHub workflow
 
-## Installation
+## Future Enhancements
 
-### Clone Repository
+* Delete posts
+* Comments on posts
+* Follow/Unfollow users
+* News feed
+* Search users
+* Responsive UI
+* Cloud deployment
 
-```bash
-git clone <repository-url>
-cd Mini-social-media-app
-```
+## Repository
 
-### Install Dependencies
+GitHub: https://github.com/codeanytimeprashant/Mini-social-media-app
 
-```bash
-npm install
-```
 
-### Start MongoDB
-
-Ensure MongoDB is running locally on:
-
-```bash
-mongodb://127.0.0.1:27017/miniproject
-```
-
-### Run Application
-
-```bash
-node app.js
-```
-
-Server runs on:
-
-```bash
-http://localhost:3000
-```
-
-## Authentication Flow
-
-1. User registers an account.
-2. Password is hashed using bcrypt.
-3. JWT token is generated after successful login.
-4. Token is stored in cookies.
-5. Protected routes verify JWT before granting access.
-
-## Learning Outcomes
-
-Through this project, I learned:
-
-* RESTful Routing
-* JWT Authentication
-* Password Hashing with bcrypt
-* MongoDB Relationships
-* Mongoose Populate
-* Cookie Management
-* Server-Side Rendering using EJS
-* Express Middleware
-* CRUD Operations
-
-## Future Improvements
-
-* Like Posts
-* Edit Posts
-* Delete Posts
-* Comments System
-* User Profile Pictures
-* Follow/Unfollow Users
-* News Feed
-* Cloud Deployment
-* Responsive UI Design
-
-## Author
-
-**Prashant Padwal**
-
-B.Tech Computer Science Engineering
-Jaypee University of Information Technology (JUIT)
-
-GitHub: https://github.com/codeanytimeprashant
