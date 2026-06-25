@@ -1,45 +1,46 @@
 # Mini Social Media App
 
-A simple full-stack social media application built with **Node.js**, **Express.js**, **MongoDB**, and **EJS**. The project demonstrates user authentication, post management, profile customization, and basic social interactions while following backend development fundamentals.
+A full-stack social media application built using **Node.js**, **Express.js**, **MongoDB**, and **EJS**. This project was developed to strengthen my understanding of backend development concepts such as authentication, database relationships, CRUD operations, and file uploads.
 
 ## Features
 
-* Secure user registration and login
-* JWT-based authentication
-* Password hashing using bcrypt
-* Create and manage posts
-* Edit posts
-* Like and unlike posts
-* Upload profile pictures using Multer
-* User profile management
-* MongoDB document relationships using Mongoose
-* Protected routes using authentication middleware
+* User Registration and Login
+* Secure Authentication using JWT
+* Password Hashing with bcrypt
+* Cookie-Based Authentication
+* Create New Posts
+* Edit Existing Posts
+* Like and Unlike Posts
+* Upload Profile Picture using Multer
+* Protected Routes
+* MongoDB Relationships using Mongoose
+* Dynamic Server-Side Rendering with EJS
 
 ## Tech Stack
 
-**Backend**
+### Backend
 
 * Node.js
 * Express.js
 
-**Database**
+### Database
 
 * MongoDB
 * Mongoose
 
-**Frontend**
+### Frontend
 
 * EJS
 * HTML
 * CSS
 
-**Authentication & Security**
+### Authentication & Security
 
-* JWT (JSON Web Token)
+* JSON Web Token (JWT)
 * bcrypt
 * cookie-parser
 
-**File Upload**
+### File Upload
 
 * Multer
 
@@ -48,51 +49,68 @@ A simple full-stack social media application built with **Node.js**, **Express.j
 ```text
 Mini-social-media-app
 │
-├── config
-├── models
-├── public
-├── views
+├── config/
+│   └── multerconfig.js
+│
+├── models/
+│   ├── post.js
+│   └── user.js
+│
+├── public/
+│   └── images/
+│       └── uploads/
+│
+├── views/
+│   ├── index.ejs
+│   ├── login.ejs
+│   ├── profile.ejs
+│   ├── profileupload.ejs
+│   └── edit.ejs
+│
 ├── app.js
 ├── package.json
+├── package-lock.json
+├── README.md
 └── .gitignore
 ```
 
-## How It Works
+## Application Workflow
 
-* Users register with their personal details.
-* Passwords are securely hashed before being stored.
-* After login, a JWT token is generated and stored in cookies.
-* Authenticated users can create, edit, like, and unlike posts.
-* Users can upload a profile picture.
+* Users can register and log in securely.
+* Passwords are hashed before being stored in MongoDB.
+* JWT tokens are generated after successful login and stored in cookies.
+* Authenticated users can create posts.
+* Users can edit their own posts.
+* Posts can be liked and unliked.
+* Users can upload and update their profile picture.
 * User-post relationships are managed using MongoDB references and Mongoose's `populate()` method.
 
-## What I Learned
+## Concepts Practiced
 
-This project helped me understand:
+This project helped me learn and practice:
 
-* Authentication using JWT
-* Password encryption with bcrypt
-* Express routing and middleware
-* MongoDB relationships
-* Mongoose `populate()`
-* CRUD operations
-* File uploads with Multer
-* Cookie-based authentication
-* Server-side rendering with EJS
-* Git and GitHub workflow
+* Express.js Routing
+* RESTful APIs
+* Middleware
+* JWT Authentication
+* Password Hashing
+* CRUD Operations
+* MongoDB Relationships
+* Mongoose Populate
+* File Uploads with Multer
+* Cookie Handling
+* Server-Side Rendering with EJS
+* Git & GitHub Workflow
 
-## Future Enhancements
+## Future Improvements
 
-* Delete posts
-* Comments on posts
-* Follow/Unfollow users
-* News feed
-* Search users
+* Delete Posts
+* Comments System
+* Follow / Unfollow Users
+* Search Users
+* User Profiles
 * Responsive UI
-* Cloud deployment
-
-## Repository
-
-GitHub: https://github.com/codeanytimeprashant/Mini-social-media-app
+* Cloud Deployment
 
 
+GitHub: https://github.com/codeanytimeprashant
